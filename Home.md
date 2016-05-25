@@ -1,7 +1,11 @@
 Welcome to the dvrk docs wiki!
 
 Useful wiki pages can be found on the sidebar to the right.
+They are also listed below in the order in which they should be read:
 
-If you just want to know how to teleoperate the robot, follow the guide here:
-[Teleoperation Usage](Teleoperation-Usage.md). Be sure to follow the safety checklist before
-starting the robot. Also be sure to read the [Robot Safety](Robot-Safety.md) page.
+1. [Python Environment Setup](Python-Environment-Setup.md)
+2. [ROS Setup](ROS-Setup.md)
+3. [DVRK Drivers and Basic Software Installation](DVRK-Drivers-and-Basic-Software-Installation.md)
+4. [Endoscope Setup and Usage](Endoscope-Setup-and-Usage.md)
+5. [Teleoperation Usage](Teleoperation-Usage.md)
+6. [Python Robot Interface](Python-Robot-Interface.md)
