@@ -9,3 +9,4 @@ They are also listed below in the order in which they should be read:
 4. [Endoscope Setup and Usage](Endoscope-Setup-and-Usage)
 5. [Teleoperation Usage](Teleoperation-Usage)
 6. [Python Robot Interface](Python-Robot-Interface)
+7. [Robot Safety](Robot-Safety)
