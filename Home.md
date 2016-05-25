@@ -1,8 +1,7 @@
 Welcome to the dvrk docs wiki!
-## Useful Pages
-1. System Installation and Setup
-2. Manual Teleoperation
-3. robot.py API
-4. Useful ROS Tutorials
-5. DVRK Safety
-6. Troubleshooting
+
+Useful wiki pages can be found on the sidebar to the right.
+
+If you just want to know how to teleoperate the robot, follow the guide here:
+[Teleoperation Usage](Teleoperation-Usage.md). Be sure to follow the safety checklist before
+starting the robot.
