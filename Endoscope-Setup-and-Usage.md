@@ -14,7 +14,7 @@ The DVRK endoscopic stereo vision system contains the following components:
 4. Next attach the cable for the focus controller and left and right cameras as shown below. The focus port is circled in red and the left and right camera cables are circled in blue.
 ![Camera Cables Image](images/camera_cables.jpeg)
 5. Attach the other end of the camera cables into the camera control units. The focus cable should be attached to the focus control unit. The focus port is circled in red and the camera cables are circled in blue.
-![Camera Cables Image 2](images/camera_cables2.jpeg)
+![Camera Cables Image 2](images/camera_cables2.JPG)
 6. Next attach the cables at the back for the camera control units. A serial cable is connects the two units to each other. This cable is highlighted in red. Two cables are used to attach each control unit to a power brick. These cables are highlighted in green. Finally each control unit is attached to the computer via SDI cables. These cables are highlighted in blue.
 ![Camera Control Unit Cables Image](images/camera_control_unit_cables.jpeg)
 7. Attach the SDI cables leading out of the camera control units into the BlackMagic Deck Link Duo card installed on the appropriate computer.
